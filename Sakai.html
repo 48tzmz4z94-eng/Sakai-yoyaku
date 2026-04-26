@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Sakaiルーム予約システム</title>
+    <style>
+        body { font-family: sans-serif; background: #eef; text-align: center; padding: 20px; }
+        .ticket { background: white; border: 2px dashed #008000; border-radius: 10px; display: inline-block; padding: 20px; width: 300px; box-shadow: 5px 5px 0 #ccc; }
+        h1 { color: #008000; font-size: 20px; }
+        input, select { width: 90%; margin: 10px 0; padding: 8px; }
+        button { background: #ff8c00; color: white; border: none; padding: 10px 20px; font-weight: bold; cursor: pointer; border-radius: 5px; }
+        button:hover { background: #e67e22; }
+    </style>
+</head>
+<body>
+
+    <div class="ticket">
+        <h1>特急 Sakaiルーム 指定席券</h1>
+        <p>区間：廊下 → 友達の部屋</p>
+        
+        <form onsubmit="alert('予約完了！\n発車時刻までにドアをノックしてください。'); return false;">
+            <label>乗車希望日</label><br>
+            <input type="date" required><br>
+
+            <label>座席の種類</label><br>
+            <select>
+                <option>A1：ベッド席（ふかふか）</option>
+                <option>B2：ゲーミングチェア席</option>
+                <option>C3：床・体育座りエリア</option>
+            </select><br>
+
+            <label>お名前（旅客名）</label><br>
+            <input type="text" placeholder="例：田中 太郎" required><br>
+
+            <button type="submit">購入を確定する</button>
+        </form>
+    </div>
+
+</body>
+</html>
+
